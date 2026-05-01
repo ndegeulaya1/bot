@@ -12,7 +12,44 @@
 	},
 	"compatibility_flags": [
 		"nodejs_compat"
-	]
+	],
+	"ai": {
+		"binding": "AI"
+	},
+	"r2_buckets": [
+		{
+			"binding": "CHARTS_BUCKET",
+			"bucket_name": "chat-charts"
+		}
+	],
+	"durable_objects": {
+		"bindings": [
+			{
+				"name": "CloudflareVoiceAgent",
+				"class_name": "CloudflareVoiceAgent"
+			}
+		]
+	},
+	"migrations": [
+		{
+			"tag": "voice-agent-v1",
+			"new_sqlite_classes": [
+				"CloudflareVoiceAgent"
+			]
+		}
+	],
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "chart-db",
+			"database_id": "fe25af2b-e745-4aa3-b151-68c73877ff35",
+			"migrations_dir": "drizzle"
+		}
+	],
+	"vars": {
+		"AI_SEARCH_INSTANCE": "icy-base-e304",
+		"AI_SEARCH_CHAT_URL": "https://9c025990-7c1e-49b9-9a9e-5a06f6acbdf5.search.ai.cloudflare.com/chat/completions"
+	}
 	/**
 	 * Smart Placement
 	 * https://developers.cloudflare.com/workers/configuration/smart-placement/#smart-placement

@@ -7,13 +7,22 @@
 		"dev": "wrangler dev",
 		"start": "wrangler dev",
 		"test": "vitest",
-		"cf-typegen": "wrangler types"
+		"cf-typegen": "wrangler types",
+		"db:generate": "drizzle-kit generate",
+		"db:migrate": "wrangler d1 migrations apply DB"
 	},
 	"devDependencies": {
 		"@cloudflare/vitest-pool-workers": "^0.12.4",
 		"@types/node": "^25.5.0",
+		"drizzle-kit": "^0.31.10",
 		"typescript": "^5.5.2",
 		"vitest": "~3.2.0",
 		"wrangler": "^4.75.0"
+	},
+	"dependencies": {
+		"@cloudflare/voice": "^0.1.2",
+		"agents": "^0.9.0",
+		"drizzle-orm": "^0.45.1",
+		"jose": "^6.2.2"
 	}
 }

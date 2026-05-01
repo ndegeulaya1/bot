@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1773924050393,
+      "tag": "0000_little_odin",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1773924050394,
+      "tag": "0001_message_mode",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1774357569401,
+      "tag": "0002_lonely_retro_girl",
+      "breakpoints": true
+    }
+  ]
+}
